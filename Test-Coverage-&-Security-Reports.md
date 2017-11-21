@@ -2,4 +2,4 @@ When a commit or merge is made the development branch, the pipeline automaticall
 
 The reports are available here:
 * [Brakeman Security Report](https://jvoss.github.io/artccmgr/public/reports/brakeman/index.html)
-* [SimpleCov Coverage Report](https://jvoss.github.io/artccmgr/public/reports/coverage/index.html)
+* [Coveralls Coverage Report](https://coveralls.io/github/jvoss/artccmgr?branch=development)
